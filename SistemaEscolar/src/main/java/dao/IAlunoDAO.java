@@ -3,6 +3,7 @@ package dao;
 import model.Aluno;
 
 import java.util.List;
+import java.util.Optional;
 
 public interface IAlunoDAO {
     //Crud
@@ -17,4 +18,6 @@ public interface IAlunoDAO {
 
     //D -> Delete
     void excluirAluno(int id);
+
+    Optional<Aluno> bucarPorId(int id);
 }
